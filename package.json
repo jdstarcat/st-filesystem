@@ -1,0 +1,15 @@
+{
+    "name": "st-filesystem",
+    "version": "1.0.0",
+    "description": "SillyTavern server plugin: notes, a library, lorebook files and saved web pages for your character.",
+    "main": "index.js",
+    "type": "module",
+    "author": "Shikaku & Jade Lebeau",
+    "license": "BSD-3-Clause",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "pdf-parse": "^2.4.5"
+    }
+}
